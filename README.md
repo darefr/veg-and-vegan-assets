@@ -1,0 +1,1 @@
+# veg-and-vegan-assets
